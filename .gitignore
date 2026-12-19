@@ -3,3 +3,6 @@
 
 # Python
 __pycache__/
+
+# Local Wi-Fi credentials
+src/settings.toml

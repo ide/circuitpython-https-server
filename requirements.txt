@@ -1,1 +1,1 @@
-adafruit_httpserver==2.3.0
+adafruit_httpserver==4.8.4
